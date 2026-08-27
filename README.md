@@ -1,27 +1,16 @@
-# Frontend: Web Application Repository
+# Smart Queue - Frontend Web Application
 
-This is a simple React web application acting as the frontend for the Smart Appointment and Queue Management System.
+React Frontend for the Smart Queue System.
 
-## Technology Stack
-- React 18
-- Vite
-- JavaScript
-
-## Setup / Getting Started
-
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-2. Run the development server:
-   ```bash
-   npm run dev
-   ```
-
-3. The application will start on `http://localhost:3000`. It is configured to proxy API requests to the API Gateway running on `http://localhost:8080`.
-
-## Student Information
+## Project Details
 - **Student Name:** [Your Name Here]
 - **Student Number:** [Your Student Number Here]
-- **GCP Project ID:** [Your GCP Project ID Here]
+- **GCP Project ID:** smartqueue-1787834777
+- **Public URL:** http://136.68.143.149/
+
+## Technology Stack
+- React + Vite
+- Cloud Run
+
+## Getting Started
+Run `npm run dev` to start locally.
